@@ -68,7 +68,7 @@ export const experience = [
     title: 'Game Developer',
     org: 'Game jams',
     place: 'Online & worldwide',
-    text: 'Gameplay programming, VR interactions on Oculus, and VFX in game jam teams, including seven entries across Global Game Jam, Nordic Game Jam and online jams.',
+    text: 'Gameplay programming, VR interactions on Oculus, and VFX in game jam teams, including entries across Global Game Jam, Nordic Game Jam and online jams.',
   },
   {
     period: 'In progress',

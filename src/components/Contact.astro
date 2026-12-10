@@ -52,7 +52,7 @@ const [mailUser, mailDomain] = site.email.split('@');
   </div>
 
   <footer class="container footer">
-    <p>© {year} {site.name}</p>
+    <p>© {year} {site.name} · <a class="footer-link" href="/privacy/">Privacy</a></p>
     <p class="footer-quote">“All things in nature occur mathematically.” · Descartes</p>
   </footer>
 </section>
@@ -161,6 +161,13 @@ const [mailUser, mailDomain] = site.email.split('@');
     border-top: 1px solid var(--border);
     font-size: var(--step--1);
     color: var(--text-muted);
+  }
+
+  .footer-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: inherit;
   }
 
   .footer-quote {
