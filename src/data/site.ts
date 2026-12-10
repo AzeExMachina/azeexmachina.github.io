@@ -4,7 +4,7 @@ export const site = {
   role: 'Senior Software Engineer',
   tagline: 'I craft real-time 3D graphics and the scalable systems behind them',
   description:
-    'I am a Senior Software Engineer with 10+ years of experience building enterprise-scale desktop applications, real-time 3D visualisation and interactive touch surfaces',
+    'Senior software engineer and team lead with 10+ years building real-time 3D, React/TypeScript web apps and the C#/.NET and Docker systems behind them.',
   location: 'Italy',
   email: 'aldegheri.d@gmail.com',
   resume: '/davide-aldegheri-resume.pdf',
