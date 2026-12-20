@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import retrobardShot from '../assets/projects/retrobard.png';
+import whyWontItStartShot from '../assets/projects/why-wont-it-start.png';
 
 export interface ProjectLink {
   label: string;
@@ -20,6 +21,27 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    title: 'Why Won’t It Start?',
+    kicker: 'Personal project · Docker Desktop extension',
+    summary:
+      'Ever had those \"why isn\'t it starting?!\" moments with a docker compose stack? Well, I did! Enters this extension: pick a project and it shows how each service started over time and, in plain words, why the ones that didn’t are stuck, starting from the root cause.',
+    highlights: [
+      'A live startup timeline for each service, rebuilt from docker inspect when Docker has already thrown the older events away',
+      'Findings in plain language, root cause first: crash loops, failing healthchecks, port conflicts, out-of-memory kills and services blocked by a dependency, each with its evidence and a next step',
+      'A service map in 2D or in 3D with Three.js, where each network is a floor, so a dependency between two services that share no network shows up as a red arrow',
+      'Read-only on purpose: it can run only ps, inspect, events, stats and logs, and the code refuses any other Docker command'
+    ],
+    stack: ['TypeScript', 'React', 'MUI', 'Three.js', 'Docker Extensions SDK', 'Vitest', 'Playwright'],
+    links: [
+      { label: 'Source on GitHub', href: 'https://github.com/AzeExMachina/why-wont-it-start', primary: true },
+      { label: 'Image on Docker Hub', href: 'https://hub.docker.com/r/davidealdegheri/why-wont-it-start' },
+    ],
+    image: {
+      src: whyWontItStartShot,
+      alt: 'The 3D service map of a broken demo stack: running services stand as blocks, green when healthy and red for db, which is unhealthy. Services that stopped or never started, such as hog (out of memory), worker (exited) and api (still waiting), lie flat.',
+    },
+  },
   {
     title: 'RetroBard',
     kicker: 'Personal project · Windows desktop app',
