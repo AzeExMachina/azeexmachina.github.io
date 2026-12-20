@@ -25,7 +25,7 @@ export const projects: Project[] = [
     title: 'Why Won’t It Start?',
     kicker: 'Personal project · Docker Desktop extension',
     summary:
-      'Ever had those “why isn’t it starting?!” moments with a Docker Compose stack? Well, I have! Enter this extension: pick a project and it shows how each service started over time and, in plain words, why the ones that didn’t are stuck, starting from the root cause.',
+      'Ever had those “why isn’t it starting?!” moments with a Docker Compose stack? Well, enter this extension: pick a project and it shows how each service started over time and, in plain words, why the ones that didn’t are stuck, starting from the root cause.',
     highlights: [
       'A live startup timeline for each service, rebuilt from docker inspect when Docker has already thrown the older events away',
       'Findings in plain language, root cause first: crash loops, failing healthchecks, port conflicts, out-of-memory kills and services blocked by a dependency, each with its evidence and a next step',
